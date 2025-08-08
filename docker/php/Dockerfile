@@ -1,5 +1,6 @@
 # docker/php/Dockerfile
-FROM php:8.2-fpm
+#php:8.2-fpm
+FROM php:8.2.11-fpm
 
 # 1. Install system dependencies and PHP extensions
 RUN apt-get update \
